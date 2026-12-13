@@ -1,0 +1,17 @@
+{
+  "name": "digital-calculator",
+  "version": "1.0.0",
+  "description": "Digital Calculator Assignment",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "readline-sync": "^1.4.10"
+  }
+}
